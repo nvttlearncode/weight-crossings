@@ -11,6 +11,8 @@ python3 crossings.py example.csv
 python3 -m unittest -v
 ```
 
+Trên Windows, nếu không có lệnh `python3`, hãy dùng `python`.
+
 CSV UTF-8 có cột đầu là `option`, tiếp theo là ít nhất hai tiêu chí. Hai hàng `start` và `end` chứa trọng số không âm, tổng mỗi hàng dương. Các hàng còn lại là tên duy nhất và điểm số cùng thang đo, cao hơn là tốt hơn. Dùng số nguyên, thập phân hoặc phân số. Mẫu tự tạo minh họa lựa chọn tuyến đi.
 
 Mỗi bộ trọng số được chuẩn hóa riêng về tổng 1. Với t từ 0 đến 1, dùng (1−t) × start + t × end. Ví dụ, Balanced đứng đầu trong [3/10, 7/10], đồng hạng với Express ở biên trái và Budget ở biên phải. Khoảng đóng có thể chồng nhau. Phương án vắng mặt không bao giờ đứng đầu.
